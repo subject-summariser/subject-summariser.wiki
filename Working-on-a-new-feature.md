@@ -1,7 +1,9 @@
 This page is aimed at defining how we should be working on the code base in order to follow correct code versioning practices
 
-# Using Source Tree
-Source tree is the recommended tool to use to manage the branches that you are working on
-To create a new branch, ensure that your current focus is on the **master**
+# Using SourceTree
+SourceTree is the recommended tool to use to manage the branches that you are working on
+To create a new branch, ensure that your current focus is on the **master** (double click on master, should be highlighted)
 
-![](C:\Users\jacob\OneDrive\OneDrive - University of Technology, Sydney\Uni\Software Engineering Practice\Ass 2)
+## Creating a branch
+In SourceTree, in the top ribbon panel, click branch.
+For the name **Use the UC ID**
