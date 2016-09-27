@@ -8,3 +8,9 @@ To run, develop and package the Subject Outline Summariser, a few development pa
 ## Python Packages
 1. pdfminer
 2. behave
+
+### Installing Python Packages
+The python 2.7.12 distribution comes with an executable called pip. This is a package installer for python.
+It is found in PythonInstallationDirectory/Scripts.
+* To install behave, in command line, type **pip install behave**
+* To install pdfminer, in command line, type **pip install pdfminer**
