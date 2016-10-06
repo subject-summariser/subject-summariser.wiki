@@ -11,6 +11,9 @@
 #Document/ICS Generation
 
 #SQL Queries
+- Query to select username and password (Login) []
+- Query to insert username and password (Register) []
+- Query to insert subject outline data (save) []
 
 #SQL Interface
 
