@@ -24,9 +24,7 @@
 #SQL Interface
 * Connect to existing database in Java [Done]
 * Generic interface to send SQL commands to database through Java [Done]
-* Translate and organise SQL outputs for application use [] 
-
-`private void hello(){}`
+* Translate and organise SQL outputs for application use []
 
 #MVC
 **Model**
