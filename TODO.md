@@ -26,5 +26,10 @@
 * Translate and organise SQL outputs for application use [] 
 
 #MVC
+**Model**
+
+**View**
+
+**Controller**
 
 #PDF Parser
