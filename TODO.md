@@ -8,8 +8,9 @@
   - Generate doc/ics [DONE]
 
 #Python to Java Interface
-* Execute Python Script [Done]
-* Get output of Python Script [Done]
+* Execute Python Script in Java [Done]
+* Get output of Python Script in Java [Done]
+* Organise python outputs in some standard way to be used in application []``
 
 #Document/ICS Generation
 * Add filepath parameter []
@@ -24,6 +25,8 @@
 * Connect to existing database in Java [Done]
 * Generic interface to send SQL commands to database through Java [Done]
 * Translate and organise SQL outputs for application use [] 
+
+`private void hello(){}`
 
 #MVC
 **Model**
