@@ -8,8 +8,12 @@
   - Generate doc/ics [DONE]
 
 #Python to Java Interface
+* Execute Python Script [Done]
+* Get output of Python Script [Done]
 
 #Document/ICS Generation
+* Add filepath parameter []
+* Add parameter indicating what fields to include []
 
 #SQL Queries
 * Query to select username and password (Login) []
@@ -17,8 +21,9 @@
 * Query to insert subject outline data (save) []
 
 #SQL Interface
-* Connect to existing database []
-* Send SQL commands to database []
+* Connect to existing database in Java [Done]
+* Generic interface to send SQL commands to database through Java [Done]
+* Translate and organise SQL outputs for application use [] 
 
 #MVC
 
