@@ -13,7 +13,7 @@
 * Organise python outputs in some standard way to be used in application []``
 
 #Document/ICS Generation
-* Add filepath parameter []
+* Add filepath parameter [Done]
 * Add parameter indicating what fields to include []
 
 #SQL Queries
